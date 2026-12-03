@@ -74,3 +74,20 @@ button.xs { padding: 4px 8px; font-size: 12px; border-radius: 8px; border-width:
 .quiz-cmp .after b { color: var(--accent); }
 .quiz-cmp .arrow { font-size: 60px; color: var(--muted); }
 .qline { display: flex; justify-content: space-between; gap: 10px; font-size: 18px; border-bottom: 1px solid var(--line); padding: 6px 0; }
+/* v2: wyniki wydarzeń, układanie kroków, quiz */
+.res-list { display: grid; gap: 6px; margin-top: 12px; }
+.res-row { background: var(--panel2); border-radius: 10px; padding: 9px 12px; border-left: 5px solid var(--line); line-height: 1.4; }
+.res-row.ok { border-left-color: var(--good); } .res-row.bad { border-left-color: var(--bad); } .res-row.warn { border-left-color: var(--warn); }
+.res-row small, .res-order small { display: block; color: var(--muted); font-size: 13.5px; margin-top: 2px; }
+.res-tag { display: inline-block; font-size: 12px; font-weight: 700; padding: 1px 7px; border-radius: 6px; background: #0d1730; color: var(--muted); margin-left: 4px; }
+.res-order { padding-left: 26px; display: grid; gap: 6px; margin: 8px 0 0; }
+.res-order li { background: var(--panel2); border-radius: 10px; padding: 9px 12px; border-left: 5px solid var(--good); }
+.res-order li.bad { border-left-color: var(--bad); }
+.ord-slots { display: grid; gap: 6px; }
+.ord-slot { display: flex; align-items: center; gap: 8px; text-align: left; background: #12304d; color: var(--text); border: 2px solid var(--accent2); border-radius: 12px; padding: 10px 12px; font-weight: 600; width: 100%; }
+.ord-slot.empty { background: transparent; border: 2px dashed var(--line); min-height: 46px; }
+.ord-slot .rm { margin-left: auto; color: var(--muted); }
+.spot-intro { font-size: 17px; line-height: 1.45; margin: 4px 0 10px; }
+.quiz-score { display: flex; align-items: center; gap: 18px; background: var(--panel); border: 2px solid var(--accent2); border-radius: 16px; padding: 14px 18px; margin: 12px 0; }
+.qs-big { font-size: 54px; font-weight: 900; color: var(--accent); line-height: 1; }
+.qs-big small { font-size: 22px; color: var(--muted); }
