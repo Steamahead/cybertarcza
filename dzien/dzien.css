@@ -1,0 +1,76 @@
+/* CyberTarcza – spotkanie 4 (dodatki do ../app.css) */
+button.small { padding: 10px 14px; font-size: 15px; }
+button.xs { padding: 4px 8px; font-size: 12px; border-radius: 8px; border-width: 1px; }
+.mentor-pill { background: #2b2350; color: #d9ccff; border-color: #6b55d6; }
+.phone { max-width: 620px; margin: 10px auto; background: #0a1020; border: 3px solid #26324d; border-radius: 30px; padding: 14px 16px 18px; }
+.phone-status { display: flex; justify-content: space-between; font-size: 14px; color: var(--muted); padding: 0 6px 8px; }
+.phone-status b { color: var(--text); font-size: 16px; }
+.tarcza { margin: 6px 0 10px; }
+.tarcza-lbl { font-size: 15px; margin-bottom: 4px; }
+.tarcza-lbl b { font-size: 18px; }
+.tarcza-bar { height: 14px; border-radius: 99px; background: var(--panel2); overflow: hidden; }
+.tarcza-bar div { height: 100%; transition: width .5s, background .5s; }
+.pending { width: 100%; background: var(--warn); color: #2a2000; font-size: 19px; margin: 6px 0 10px; animation: pulsebtn 1.2s infinite; }
+.phone-sec { font-weight: 800; color: var(--accent2); margin: 10px 0 8px; font-size: 15px; }
+.phone-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+@media (max-width: 420px) { .phone-grid { grid-template-columns: repeat(3, 1fr); } }
+.app-ic { background: #141e36; color: var(--text); font-weight: 600; font-size: 12.5px; padding: 10px 4px; display: flex; flex-direction: column; align-items: center; gap: 4px; border-radius: 16px; }
+.app-ic span { font-size: 30px; }
+.phone-mis { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; margin-top: 14px; font-size: 14px; color: var(--muted); }
+.phone-mis b { color: var(--text); }
+.app-item { display: flex; gap: 10px; align-items: center; background: var(--panel2); border: 2px solid var(--line); border-radius: 12px; padding: 12px; margin: 8px 0; line-height: 1.4; }
+.app-item.is-found { border-color: var(--good); }
+.app-item.is-wrong { border-color: var(--bad); }
+.app-item .why { font-size: 14px; color: var(--muted); margin-top: 4px; }
+.app-item code { color: var(--warn); font-size: 16px; }
+.col2 { display: flex; flex-direction: column; gap: 6px; flex: none; }
+.notif { max-width: 640px; margin: 10px auto; }
+.notif-head { display: flex; gap: 10px; align-items: baseline; font-size: 22px; margin: 6px 0; }
+.notif-head span { color: var(--warn); font-weight: 800; }
+.perm-row { display: flex; gap: 8px; align-items: center; background: var(--panel2); border-radius: 12px; padding: 10px 12px; margin: 6px 0; font-size: 17px; }
+.perm-row button, .col2 button, .app-item button { background: #0d1730; color: var(--text); border: 2px solid var(--line); }
+.app-item button.danger { background: var(--bad); color: #fff; border-color: var(--bad); }
+.on-allow { border-color: var(--good) !important; background: rgba(57,230,176,.2) !important; }
+.on-deny { border-color: var(--bad) !important; background: rgba(255,93,115,.2) !important; }
+.ordnum { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--accent2); color: #04192a; margin-right: 6px; }
+.dots { color: var(--bad); letter-spacing: 1px; font-size: 13px; margin-left: 4px; white-space: nowrap; }
+.chunk { cursor: pointer; border-radius: 6px; padding: 1px 3px; border-bottom: 2px dashed #94a3b8; }
+.chunk.on { background: #fde047; border-bottom-color: #b91c1c; }
+.flag-card .txt { line-height: 1.8; }
+.family-card, .cert { background: #fff; color: #0f172a; border-radius: 22px; padding: 22px; margin: 16px auto; max-width: 640px; text-align: center; border: 6px solid var(--accent2); }
+.fc-head { font-size: 28px; font-weight: 900; color: #1d4ed8; }
+.fc-team { font-size: 22px; font-weight: 800; margin: 6px 0 12px; }
+.family-card ol { text-align: left; font-size: 19px; line-height: 1.5; }
+.fc-date, .cert-date { color: #475569; font-size: 14px; margin-top: 8px; }
+.family-card .sponsor, .cert .sponsor { margin: 14px 0 0; padding: 0; }
+.cert { border-color: #f5b301; }
+.cert-top { letter-spacing: 6px; color: #64748b; font-weight: 800; }
+.cert-title { font-size: 40px; font-weight: 900; color: #0f766e; }
+.cert-team { font-size: 28px; font-weight: 800; margin: 10px 0; }
+.cert-score { font-weight: 800; font-size: 18px; }
+.coop-shield { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 12px 0; }
+.coop-shield .cs { background: var(--panel2); border: 2px solid var(--line); border-radius: 14px; padding: 10px 4px; text-align: center; font-size: 28px; opacity: .55; }
+.coop-shield .cs small { display: block; font-size: 12px; color: var(--muted); }
+.coop-shield .cs.lit { opacity: 1; border-color: var(--good); background: rgba(57,230,176,.18); box-shadow: 0 0 18px rgba(57,230,176,.35); }
+.coop-shield.big .cs { font-size: 54px; padding: 18px 6px; }
+.coop-shield.big .cs small { font-size: 16px; }
+.coop-shield .cs small.who { font-size: 13px; margin-top: 4px; color: var(--text); }
+.code-big { font-size: 40px; letter-spacing: 8px; color: var(--accent); font-family: ui-monospace, Consolas, monospace; }
+/* tablica */
+.ev-board { background: #f4f6fb; color: #111827; border-radius: 20px; padding: 20px 24px; }
+.ev-time { font-size: 20px; font-weight: 800; color: #b45309; }
+.ev-text { font-size: 28px; line-height: 1.4; margin-top: 6px; }
+.dist { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.dist li { display: flex; justify-content: space-between; gap: 10px; background: var(--panel2); border-radius: 10px; padding: 10px 14px; font-size: 20px; border-left: 6px solid var(--bad); }
+.dist li.good { border-left-color: var(--good); }
+.dist li b { font-size: 24px; }
+.team-acts { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px; }
+.team-acts button { color: var(--muted); }
+.mod-item { background: var(--panel2); border-radius: 12px; padding: 10px; margin: 8px 0; display: grid; gap: 8px; }
+.mod-item.rej { opacity: .5; }
+.quiz-cmp { display: flex; align-items: center; justify-content: center; gap: 30px; }
+.quiz-cmp div { text-align: center; }
+.quiz-cmp b { display: block; font-size: 80px; font-weight: 900; }
+.quiz-cmp .after b { color: var(--accent); }
+.quiz-cmp .arrow { font-size: 60px; color: var(--muted); }
+.qline { display: flex; justify-content: space-between; gap: 10px; font-size: 18px; border-bottom: 1px solid var(--line); padding: 6px 0; }
