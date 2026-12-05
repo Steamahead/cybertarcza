@@ -41,7 +41,7 @@ button.xs { padding: 4px 8px; font-size: 12px; border-radius: 8px; border-width:
 .fc-head { font-size: 28px; font-weight: 900; color: #1d4ed8; }
 .fc-team { font-size: 22px; font-weight: 800; margin: 6px 0 12px; }
 .family-card ol { text-align: left; font-size: 19px; line-height: 1.5; }
-.fc-date, .cert-date { color: #475569; font-size: 14px; margin-top: 8px; }
+.fc-date, .cert-date { color: #0f172a; font-size: 17px; font-weight: 700; margin-top: 10px; display: block; }
 .family-card .sponsor, .cert .sponsor { margin: 14px 0 0; padding: 0; }
 .cert { border-color: #f5b301; }
 .cert-top { letter-spacing: 6px; color: #64748b; font-weight: 800; }
